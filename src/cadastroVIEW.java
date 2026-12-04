@@ -166,8 +166,15 @@ public class cadastroVIEW extends javax.swing.JFrame {
 
             boolean salvo = new ProdutosDAO().cadastrarProduto(produto);
             if (salvo) {
+                javax.swing.JOptionPane.showMessageDialog(this,
+                        "Produto cadastrado com sucesso!", "Cadastro realizado",
+                        javax.swing.JOptionPane.INFORMATION_MESSAGE);
                 cadastroNome.setText("");
                 cadastroValor.setText("");
+            } else {
+                javax.swing.JOptionPane.showMessageDialog(this,
+                        "O produto não foi cadastrado.", "Falha no cadastro",
+                        javax.swing.JOptionPane.WARNING_MESSAGE);
             }
         } catch (NumberFormatException erro) {
             javax.swing.JOptionPane.showMessageDialog(this,
