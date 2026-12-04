@@ -1,0 +1,10 @@
+# Arquivos gerados pelo NetBeans/Ant
+/build/
+/dist/
+
+# Configurações locais do NetBeans
+/nbproject/private/
+
+# Arquivos temporários
+*.log
+*.tmp
