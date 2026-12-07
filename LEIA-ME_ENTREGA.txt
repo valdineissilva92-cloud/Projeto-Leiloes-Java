@@ -1,0 +1,22 @@
+PACOTE DE ENTREGA – PROJETO LEILÕES JAVA
+
+Conteúdo:
+- Projeto-Leiloes-Java/: projeto NetBeans completo, com src, formulários, nbproject,
+  bibliotecas, README.md e script uc11.sql.
+- Relatorio/: relatório da Atividade 1 em PDF e DOCX.
+- Evidencias/: capturas de tela relacionadas ao relatório, quando disponíveis.
+
+Banco de dados:
+1. Abra o arquivo uc11.sql no MySQL Workbench e execute o script.
+2. Confira se o banco/schema e a tabela produtos foram criados.
+3. A aplicação usa as propriedades Java db.user e db.password.
+   Configure a senha localmente nas opções da JVM do NetBeans, sem gravá-la no código.
+   Exemplo: -Ddb.user=root -Ddb.password=SUA_SENHA
+
+GitHub:
+https://github.com/valdineissilva92-cloud/Projeto-Leiloes-Java
+
+Observação:
+O relatório incluído é o relatório da Atividade 1 (versionamento Git/GitHub).
+Se a atividade atual exigir um relatório específico da Atividade 2, ele deverá ser
+complementado com as evidências e os procedimentos dessa atividade.
